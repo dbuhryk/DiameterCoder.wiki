@@ -6,6 +6,9 @@ you need to know this to start using this
 * GenericDictionary
 * XMLDictionary
 
+### Basic coder
+* DiameterCoder
+
 ### Basic dictionary types
 * DictionaryAvp
 * DictionaryApplication
