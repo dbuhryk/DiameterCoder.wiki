@@ -1,6 +1,4 @@
-Welcome to the DiameterCoder wiki!
-
-you need to know this to start using this
+You need to know this to start using this
 
 ### Basic dictionary loaders
 * GenericDictionary
